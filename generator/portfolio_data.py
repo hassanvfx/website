@@ -640,6 +640,7 @@ BOOKS = [
     },
     {
         "title": "The Fly of the Humanized Robot",
+        "hidden": True,
         "subtitle": "An Algorithm to Heal the Soul",
         "year": "2020",
         "language": "English",

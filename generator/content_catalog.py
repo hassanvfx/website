@@ -83,7 +83,7 @@ PAGE_COMPOSITIONS = {
         "books": ("meme-arcade-book",),
     },
     "startups": {"exits": ("ultrakam", "flyr", "viddy"), "companies": ("spreeai", "community"), "lab": "waken"},
-    "books": {"technical": ("clineflow-book", "mac-silicon-book", "meme-arcade-book"), "earlier": ("mst-book", "nemos-mirror", "cyberpunks", "humanized-robot")},
+    "books": {"technical": ("clineflow-book", "mac-silicon-book", "meme-arcade-book"), "earlier": ("mst-book", "nemos-mirror", "cyberpunks")},
 }
 
 # Article metadata includes a precise topic tag, allowing one source to render

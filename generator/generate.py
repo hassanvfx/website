@@ -931,6 +931,8 @@ def generate_books_html(books=None):
     books = BOOKS if books is None else books
     items = []
     for book in books:
+        if book.get("hidden"):
+            continue
         press_html = f'<p class="press">{book["press"]}</p>' if book.get("press") else ""
         target = "" if book.get("local") else ' target="_blank"'
         cover_class = "book-cover book-cover--portrait" if book.get("portrait_cover") else "book-cover"
