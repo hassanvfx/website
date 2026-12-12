@@ -1661,6 +1661,7 @@ def generate_header(page):
         <a class="site-identity" href="index.html"><span class="identity-mark" aria-hidden="true">hu.</span><span>Hassan Uriostegui</span></a>
         <div class="desktop-links">{links}</div>
         <a class="desktop-clineflow" href="{CLINEFLOW['website']}" target="_blank" rel="noopener noreferrer">ClineFlow <span aria-hidden="true">↗</span></a>
+        <a class="desktop-cinekit cinekit-nav-link" href="https://cinekit.ai/" target="_blank" rel="noopener noreferrer"><img {image_attributes('cinekit-logo', sizes='20px')} alt="" />CineKit <span aria-hidden="true">↗</span></a>
         <a class="header-book" href="https://intro.co/hassanuriostegui" target="_blank" rel="noopener noreferrer">Book a call <span aria-hidden="true">↗</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" hidden>Menu <span aria-hidden="true">＋</span></button>
       </nav>
@@ -1671,6 +1672,7 @@ def generate_header(page):
       <div class="mobile-menu-actions">
         <a class="signal-button" href="https://intro.co/hassanuriostegui" target="_blank" rel="noopener noreferrer">Book a consultation ↗</a>
         <a class="signal-button mobile-clineflow" href="{CLINEFLOW['website']}" target="_blank" rel="noopener noreferrer">ClineFlow <span aria-hidden="true">↗</span></a>
+        <a class="signal-button cinekit-nav-link" href="https://cinekit.ai/" target="_blank" rel="noopener noreferrer"><img {image_attributes('cinekit-logo', sizes='20px')} alt="" />CineKit <span aria-hidden="true">↗</span></a>
       </div>
     </dialog>
     <noscript><nav class="noscript-nav" aria-label="All sections">{mobile_links}</nav></noscript>

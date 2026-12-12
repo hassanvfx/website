@@ -3653,6 +3653,9 @@ img { max-width: 100%; }
 .desktop-clineflow, .desktop-clineflow:visited, .desktop-clineflow:hover, .desktop-clineflow:focus-visible { color: var(--cyan); }
 .desktop-clineflow { font-weight: 600; white-space: nowrap; }
 .desktop-clineflow span { margin-left: 4px; }
+.cinekit-nav-link { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-weight: 600; white-space: nowrap; }
+.cinekit-nav-link img { display: block; width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
+.site-nav .cinekit-nav-link { color: var(--paper); }
 .site-nav .header-book {  border-radius: 4px; padding: 11px 17px; color: var(--paper); }
 .header-book span { margin-left: 16px; }
 .menu-toggle, .menu-close {  background: var(--surface); color: var(--paper); padding: 11px 14px; min-height: 44px; border-radius: 4px; }
@@ -3925,7 +3928,7 @@ html[data-reduced-motion="true"] { scroll-behavior: auto; }
   .site-nav { width: calc(100% - 40px); gap: 12px; }
   .site-nav .site-identity { gap: 10px; }
   .site-identity > span:last-child { display: inline; font-size: .75rem; }
-  .desktop-links, .site-nav .desktop-clineflow, .site-nav .header-book { display: none; }
+  .desktop-links, .site-nav .desktop-clineflow, .site-nav .desktop-cinekit, .site-nav .header-book { display: none; }
   .menu-toggle { display: inline-flex; align-items: center; gap: 12px; font-size: .875rem; }
   .signal-hero-inner { grid-template-columns: 1fr; padding: 48px 24px 40px; gap: 46px; }
   .signal-copy h1 { font-size: clamp(3rem,10.5vw,4.6rem); margin-bottom: 24px; }

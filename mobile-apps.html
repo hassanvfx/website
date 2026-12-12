@@ -3679,6 +3679,9 @@ img { max-width: 100%; }
 .desktop-clineflow, .desktop-clineflow:visited, .desktop-clineflow:hover, .desktop-clineflow:focus-visible { color: var(--cyan); }
 .desktop-clineflow { font-weight: 600; white-space: nowrap; }
 .desktop-clineflow span { margin-left: 4px; }
+.cinekit-nav-link { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-weight: 600; white-space: nowrap; }
+.cinekit-nav-link img { display: block; width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
+.site-nav .cinekit-nav-link { color: var(--paper); }
 .site-nav .header-book {  border-radius: 4px; padding: 11px 17px; color: var(--paper); }
 .header-book span { margin-left: 16px; }
 .menu-toggle, .menu-close {  background: var(--surface); color: var(--paper); padding: 11px 14px; min-height: 44px; border-radius: 4px; }
@@ -3951,7 +3954,7 @@ html[data-reduced-motion="true"] { scroll-behavior: auto; }
   .site-nav { width: calc(100% - 40px); gap: 12px; }
   .site-nav .site-identity { gap: 10px; }
   .site-identity > span:last-child { display: inline; font-size: .75rem; }
-  .desktop-links, .site-nav .desktop-clineflow, .site-nav .header-book { display: none; }
+  .desktop-links, .site-nav .desktop-clineflow, .site-nav .desktop-cinekit, .site-nav .header-book { display: none; }
   .menu-toggle { display: inline-flex; align-items: center; gap: 12px; font-size: .875rem; }
   .signal-hero-inner { grid-template-columns: 1fr; padding: 48px 24px 40px; gap: 46px; }
   .signal-copy h1 { font-size: clamp(3rem,10.5vw,4.6rem); margin-bottom: 24px; }
@@ -4788,6 +4791,7 @@ main .startup-case[id] { scroll-margin-top: 72px; }
         <a class="site-identity" href="index.html"><span class="identity-mark" aria-hidden="true">hu.</span><span>Hassan Uriostegui</span></a>
         <div class="desktop-links"><a class="nav-link" href="agentic-ai.html">Agentic AI</a><a class="nav-link is-current" href="mobile-apps.html" aria-current="page">Mobile Apps</a><a class="nav-link" href="startups.html">Startups</a><a class="nav-link" href="books.html">Publications</a><a class="nav-link" href="github.html">GitHub</a><a class="nav-link" href="profile.html">Resume</a></div>
         <a class="desktop-clineflow" href="https://clineflow.com/" target="_blank" rel="noopener noreferrer">ClineFlow <span aria-hidden="true">↗</span></a>
+        <a class="desktop-cinekit cinekit-nav-link" href="https://cinekit.ai/" target="_blank" rel="noopener noreferrer"><img src="assets/cinekit-logo.f374f6e5d93f.webp" width="96" height="92" decoding="async" alt="" />CineKit <span aria-hidden="true">↗</span></a>
         <a class="header-book" href="https://intro.co/hassanuriostegui" target="_blank" rel="noopener noreferrer">Book a call <span aria-hidden="true">↗</span></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobileMenu" hidden>Menu <span aria-hidden="true">＋</span></button>
       </nav>
@@ -4798,6 +4802,7 @@ main .startup-case[id] { scroll-margin-top: 72px; }
       <div class="mobile-menu-actions">
         <a class="signal-button" href="https://intro.co/hassanuriostegui" target="_blank" rel="noopener noreferrer">Book a consultation ↗</a>
         <a class="signal-button mobile-clineflow" href="https://clineflow.com/" target="_blank" rel="noopener noreferrer">ClineFlow <span aria-hidden="true">↗</span></a>
+        <a class="signal-button cinekit-nav-link" href="https://cinekit.ai/" target="_blank" rel="noopener noreferrer"><img src="assets/cinekit-logo.f374f6e5d93f.webp" width="96" height="92" decoding="async" alt="" />CineKit <span aria-hidden="true">↗</span></a>
       </div>
     </dialog>
     <noscript><nav class="noscript-nav" aria-label="All sections"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="https://intro.co/hassanuriostegui" target="_blank" rel="noopener noreferrer">Book a call</a><a class="nav-link" href="agentic-ai.html">Agentic AI</a><a class="nav-link is-current" href="mobile-apps.html" aria-current="page">Mobile Apps</a><a class="nav-link" href="startups.html">Startups</a><a class="nav-link" href="books.html">Publications</a><a class="nav-link" href="github.html">GitHub</a><a class="nav-link" href="profile.html">Resume</a></nav></noscript>

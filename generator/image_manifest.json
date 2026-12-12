@@ -175,6 +175,17 @@
     "url": "assets/btwin-wall-icon.b4b3bd833946.webp",
     "width": 1024
   },
+  "cinekit-logo": {
+    "fingerprint": "f374f6e5d93f",
+    "height": 92,
+    "max_width": 96,
+    "original_height": 1226,
+    "original_width": 1283,
+    "preset": "graphic",
+    "source": "generator/.asset-inputs/cinekit-logo.png",
+    "url": "assets/cinekit-logo.f374f6e5d93f.webp",
+    "width": 96
+  },
   "citations-cover": {
     "fingerprint": "bcc7496f7179",
     "height": 926,
