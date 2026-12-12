@@ -30,6 +30,11 @@ NAVIGATION = (
 )
 
 PROJECTS = {
+    "cinekit": {
+        "name": "CineKit.AI", "role": "Creator", "year": "2026 · Private beta",
+        "website": "https://cinekit.ai/", "link_label": "Explore CineKit.AI",
+        "video": "https://player.vimeo.com/video/1253114547",
+    },
     "clineflow": CLINEFLOW,
     "meme-arcade": MEME_ARCADE,
     "wwdc14": WWDC14_FEATURE,
@@ -71,7 +76,7 @@ PAGE_COMPOSITIONS = {
         "books": ("clineflow-book", "mac-silicon-book", "meme-arcade-book"),
     },
     "agentic-ai": {
-        "projects": ("clineflow", "btwinfriends", "twinchat", "newsmusic", "lyrics-refiner"),
+        "projects": ("cinekit", "clineflow", "btwinfriends", "twinchat", "newsmusic", "lyrics-refiner"),
         "open_source": ("clineflow", "kie-api-python", "newsmusic", "lyrics-refiner"),
         "articles": ("ai-copyright-weights", "writing-agent-alignment"),
         "books": ("clineflow-book", "mac-silicon-book"),
@@ -137,6 +142,8 @@ GITHUB_FEATURED = ("clineflow", "kie-api-python", "ios-framework", "ios-storage"
 # Research checked 2026-09-07. Highlights distinguish personal contributions
 # from company-scale outcomes. A source link must support its whole highlight.
 STARTUP_SOURCES = {
+    "cinekit-paper": {"label": "CineKit whitepaper · Dec 2026", "kind": "Author-reported architecture and results", "url": "https://cinekit.ai/paper/"},
+    "cinekit-demo": {"label": "How CineKit works", "kind": "Product explainer", "url": "https://cinekit.ai/how-it-works"},
     "resume": {"label": "Résumé", "kind": "Career record", "url": PROFESSIONAL_PROFILE["pdf"]},
     "spree-valuation": {"label": "SpreeAI · May 2025", "kind": "Company release", "url": "https://www.prnewswire.com/news-releases/spreeai-is-redefining-retail-with-virtual-ai-powered-try-ons-curated-by-the-top-in-tech-and-fashion-302447115.html"},
     "community-scale": {"label": "Fast Company · Sep 2020", "kind": "Independent reporting", "url": "https://www.fastcompany.com/90554036/why-president-barack-obama-is-giving-out-his-phone-number-today"},
@@ -240,6 +247,18 @@ STARTUP_HERO_HIGHLIGHTS = (("spreeai", 0), ("community", 0), ("flyr", 0), ("vidd
 # lens on systems and technical choices. Existing startup cases stay canonical
 # for shared companies rather than repeating their facts in another page model.
 PROJECT_CASES = {
+    "cinekit": {
+        "category": "Agentic filmmaking", "icon": "filmography", "accent": "cyan",
+        "thesis": "A cinematic compiler: from story to film, and film back to an editable plan.",
+        "contribution": "Built CineKit.AI around a shared Screenplay Spec that carries story, cast, continuity, shots, and sound through production. Code enforces fixed decisions while models handle creative choices. Review a complete preview with voices, music, and timing before generating video, or turn existing footage into an editable project for a new cast or world.",
+        "contribution_source": "cinekit-paper", "additional_source": "cinekit-demo",
+        "highlights": (
+            {"value": "Two ways", "label": "Compile and retake", "detail": "Screenplays and existing footage feed the same structured plan and production pipeline.", "scope": "Architecture", "source": "cinekit-paper"},
+            {"value": "14 tracks", "label": "Continuity enforced in code", "detail": "A typed ledger carries character, object, and place state between shots, with identity references preserved through model handoffs.", "scope": "Continuity", "source": "cinekit-paper"},
+            {"value": "Previz", "label": "Watch the film before rendering", "detail": "A full preview combines still panels, voices, music, and planned timing using the final film's own mixer.", "scope": "Creative review", "source": "cinekit-paper"},
+            {"value": "Replay", "label": "Reuse work and verify changes", "detail": "Content-keyed caching supports replay without new provider calls. The paper reports 3,155 clips rebuilt under two code trees with zero changes.", "scope": "Reported verification", "source": "cinekit-paper"},
+        ),
+    },
     "clineflow": {
         "category": "Agentic infrastructure", "icon": "clineflow", "accent": "cyan", "role": "Creator",
         "thesis": "Durable project knowledge that travels with the work.",

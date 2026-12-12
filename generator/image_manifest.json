@@ -1,4 +1,15 @@
 {
+  "ai-copyright-weights-cover": {
+    "fingerprint": "f5d54dadcbff",
+    "height": 926,
+    "max_width": 720,
+    "original_height": 926,
+    "original_width": 720,
+    "preset": "graphic",
+    "source": "https://hassanvfx.github.io/website/assets/citations-cover.bcc7496f7179.webp",
+    "url": "assets/ai-copyright-weights-cover.f5d54dadcbff.webp",
+    "width": 720
+  },
   "ai-from-tensors-to-agents-cover": {
     "fingerprint": "c275b3bbead2",
     "height": 1200,

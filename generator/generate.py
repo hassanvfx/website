@@ -1073,7 +1073,7 @@ PROJECT_VISUALS = {
 }
 
 ARTICLE_VISUALS = {
-    "ai-copyright-weights": "clineflow-hero",
+    "ai-copyright-weights": "ai-copyright-weights-cover",
     "writing-demystify-swiftui": "writing-modular-swift",
     "writing-datastore": "datastore-hero",
     "writing-securevault": "securevault-article",
@@ -1167,7 +1167,7 @@ def generate_agentic_page():
     composition = PAGE_COMPOSITIONS["agentic-ai"]
     return (generate_topic_hero("Agentic AI", "Agentic AI, context, and prompts", "Systems for preserving project knowledge, shaping agent behavior, and turning repeatable workflows into durable tools.", image="infinite-ai-context-cover")
             + generate_topic_index((("projects", "Projects"), ("open-source", "Open Source"), ("ai-copyright-weights-feature", "Research"), ("articles", "Articles & Books")))
-            + generate_catalog_section("projects", "Selected systems", "Agentic AI projects", "Five product explorations across context, companions, and creative automation.", generate_topic_project_cases(composition["projects"], "agentic-ai", include_related_publications=True), "startup-cases project-cases")
+            + generate_catalog_section("projects", "Selected systems", "Agentic AI projects", "Product explorations across filmmaking, context, companions, and creative automation.", generate_topic_project_cases(composition["projects"], "agentic-ai", include_related_publications=True), "startup-cases project-cases")
             + generate_catalog_section("open-source", "Public source", "Open-source projects", "Repository-backed tools for context and creative automation.", [generate_repository_collection_card(item, card_id=f"{item}-source", title=("KIE CLI & MCP" if item == "kie-api-python" else entity_name(PROJECTS[item]))) for item in composition["open_source"]], "repository-deck")
             + generate_home_research_callout("ai-copyright-weights-feature", "ai-copyright-weights-feature-title", include_overview_link=False)
             + generate_showcase_section("articles", "Field notes", "Agentic articles", "Writing about prompt engineering, provenance, and durable AI context.", [generate_showcase_article_card(item, index) for index, item in enumerate(item for item in composition["articles"] if item != "ai-copyright-weights")])

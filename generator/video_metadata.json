@@ -1,4 +1,10 @@
 {
+  "https://player.vimeo.com/video/1253114547": {
+    "width": 426,
+    "height": 240,
+    "title": "Cinekit: The Cinematic Compiler",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1253114547"
+  },
   "https://player.vimeo.com/video/1001075745": {
     "width": 426,
     "height": 240,
