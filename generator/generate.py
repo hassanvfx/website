@@ -1731,7 +1731,12 @@ def generate_proof():
     logos = ''.join(f'<div class="press-logo-item"><img {image_attributes(logo["logo"], loading="lazy")} alt="{logo["name"]}" /></div>' for logo in PRESS_LOGOS)
     repeats = ''.join(f'<div class="press-logo-item"><img {image_attributes(logo["logo"], loading="lazy")} alt="" /></div>' for logo in PRESS_LOGOS)
     return f'''
-    <section id="proof" class="proof-section" aria-label="Experience and recognition">
+    <section id="proof" class="proof-section" aria-labelledby="career-impact-title">
+      <header class="proof-heading">
+        <p class="signal-eyebrow">Hassan Uriostegui · Across my work</p>
+        <h2 id="career-impact-title">Career impact</h2>
+        <p>Milestones across my career in mobile products, startups, and AI.</p>
+      </header>
       <div class="stats-row">{generate_stats_html()}</div>
       <div class="proof-press">
         <div class="press-strip-heading"><a href="{resolve_navigation_href('#press', 'home')}">IN THE PRESS ↗</a><button type="button" class="press-pause" hidden>Pause logos</button></div>

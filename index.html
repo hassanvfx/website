@@ -3742,6 +3742,10 @@ img { max-width: 100%; }
 .hero-baseline { max-width: 1320px; margin: auto;  padding: 22px 48px; display: flex; justify-content: space-between; gap: 24px; font-size: .75rem; letter-spacing: .14em; color: #93a5b3; }
 .hero-baseline a { color: var(--cyan); }
 .proof-section { max-width: 1224px; margin: auto; padding: 52px 0 0; }
+.proof-heading { margin-bottom: 36px; }
+.proof-heading .signal-eyebrow { margin-bottom: 14px; }
+.proof-heading h2 { margin: 0 0 14px; color: var(--paper); font: 500 clamp(2rem, 4vw, 3.5rem)/1.1 var(--font-sans); letter-spacing: -.04em; }
+.proof-heading > p:last-child { max-width: 600px; margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
 .proof-section .stats-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; margin: 0; padding: 0; }
 .stat-item { text-align: left; padding: 4px 32px; }
 .proof-section .stat-item { border-right: 1px solid var(--line); }
@@ -4860,7 +4864,12 @@ main .startup-case[id] { scroll-margin-top: 72px; }
         <div class="video-frame" style="--video-ratio: 426 / 240"><iframe src="https://player.vimeo.com/video/1251046872" title="CineKit Reel 2026" width="426" height="240" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
       </div>
     </section>
-    <section id="proof" class="proof-section" aria-label="Experience and recognition">
+    <section id="proof" class="proof-section" aria-labelledby="career-impact-title">
+      <header class="proof-heading">
+        <p class="signal-eyebrow">Hassan Uriostegui · Across my work</p>
+        <h2 id="career-impact-title">Career impact</h2>
+        <p>Milestones across my career in mobile products, startups, and AI.</p>
+      </header>
       <div class="stats-row"><div class="stat-item">
           <div class="value">40M+</div>
           <div class="label">Users Reached</div>

@@ -3716,6 +3716,10 @@ img { max-width: 100%; }
 .hero-baseline { max-width: 1320px; margin: auto;  padding: 22px 48px; display: flex; justify-content: space-between; gap: 24px; font-size: .75rem; letter-spacing: .14em; color: #93a5b3; }
 .hero-baseline a { color: var(--cyan); }
 .proof-section { max-width: 1224px; margin: auto; padding: 52px 0 0; }
+.proof-heading { margin-bottom: 36px; }
+.proof-heading .signal-eyebrow { margin-bottom: 14px; }
+.proof-heading h2 { margin: 0 0 14px; color: var(--paper); font: 500 clamp(2rem, 4vw, 3.5rem)/1.1 var(--font-sans); letter-spacing: -.04em; }
+.proof-heading > p:last-child { max-width: 600px; margin: 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
 .proof-section .stats-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 0; margin: 0; padding: 0; }
 .stat-item { text-align: left; padding: 4px 32px; }
 .proof-section .stat-item { border-right: 1px solid var(--line); }
