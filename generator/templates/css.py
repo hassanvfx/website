@@ -3683,6 +3683,8 @@ img { max-width: 100%; }
 .signal-menu .mobile-menu-actions .signal-button { width: 100%; }
 .signal-menu .mobile-menu-actions .mobile-clineflow { background: #00d4ff; color: #071015; box-shadow: 0 12px 30px rgba(0, 212, 255, .18); }
 .signal-menu .mobile-menu-actions .mobile-clineflow:hover { background: #7de7ff; color: #071015; box-shadow: 0 16px 38px rgba(0, 212, 255, .24); }
+.signal-menu .mobile-menu-actions .cinekit-nav-link { background: #090812; color: #fff; border: 1px solid rgba(255, 255, 255, .14); box-shadow: none; }
+.signal-menu .mobile-menu-actions .cinekit-nav-link:hover { background: #151222; color: #fff; box-shadow: none; }
 .noscript-nav { padding: 16px; display: flex; flex-wrap: wrap; gap: 16px; }
 .signal-hero { isolation: isolate; position: relative; overflow: clip; background: radial-gradient(ellipse at 82% 35%, #123044 0%, transparent 49%), var(--ink); }
 .signal-hero-inner { max-width: 1320px; margin: auto; padding: 88px 48px 76px; display: grid; grid-template-columns: 1.22fr 1fr; gap: 72px; align-items: center; }
