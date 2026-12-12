@@ -34,6 +34,8 @@ PROJECTS = {
         "name": "CineKit.AI", "role": "Creator", "year": "2026 · Private beta",
         "website": "https://cinekit.ai/", "link_label": "Explore CineKit.AI",
         "video": "https://player.vimeo.com/video/1253114547",
+        "showcase_video": "https://player.vimeo.com/video/1251046872",
+        "showcase_title": "CineKit Reel 2026",
     },
     "clineflow": CLINEFLOW,
     "meme-arcade": MEME_ARCADE,

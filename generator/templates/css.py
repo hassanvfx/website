@@ -3656,6 +3656,18 @@ img { max-width: 100%; }
 .cinekit-nav-link { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font-weight: 600; white-space: nowrap; }
 .cinekit-nav-link img { display: block; width: 20px; height: 20px; object-fit: contain; flex-shrink: 0; }
 .site-nav .cinekit-nav-link { color: var(--paper); }
+.cinekit-home { padding: clamp(48px, 7vw, 96px) 24px; background: radial-gradient(ellipse at 15% 0, rgba(164, 46, 255, .16), transparent 55%), radial-gradient(ellipse at 90% 100%, rgba(0, 188, 255, .10), transparent 55%), #0d0b1b; border-block: 1px solid var(--line); }
+.cinekit-home-inner { max-width: 1224px; margin: auto; }
+.cinekit-home-heading { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(24px, 5vw, 80px); align-items: end; margin-bottom: 36px; }
+.cinekit-home-brand { display: inline-flex; align-items: center; gap: 12px; font-size: 1.2rem; font-weight: 600; color: var(--paper); margin-bottom: 24px; }
+.cinekit-home-brand img { width: 44px; height: 44px; object-fit: contain; }
+.cinekit-home .signal-eyebrow { margin-bottom: 16px; color: #c8a7ff; }
+.cinekit-home h2 { font: 500 clamp(2.7rem, 6vw, 5.5rem)/1.02 var(--font-sans); letter-spacing: -.05em; color: var(--paper); margin: 0; }
+.cinekit-home-copy p { font-size: clamp(1rem, 1.7vw, 1.25rem); line-height: 1.6; color: var(--paper); }
+.cinekit-home-copy .cinekit-home-caption { color: var(--muted); font-size: .95rem; }
+.cinekit-home-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; margin-top: 24px; }
+.cinekit-home .video-frame { border: 1px solid rgba(200, 167, 255, .24); border-radius: 12px; overflow: hidden; box-shadow: 0 24px 70px rgba(0, 0, 0, .3); }
+@media (max-width: 800px) { .cinekit-home-heading { grid-template-columns: 1fr; } .cinekit-home-brand { margin-bottom: 20px; } }
 .site-nav .header-book {  border-radius: 4px; padding: 11px 17px; color: var(--paper); }
 .header-book span { margin-left: 16px; }
 .menu-toggle, .menu-close {  background: var(--surface); color: var(--paper); padding: 11px 14px; min-height: 44px; border-radius: 4px; }

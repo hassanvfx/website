@@ -1415,8 +1415,30 @@ def render_portfolio(page="home"):
             f'<script>{INTERACTION_SCRIPT}</script></body></html>')
 
 
+def generate_cinekit_home_feature():
+    cinekit = PROJECTS["cinekit"]
+    return f'''
+    <section class="cinekit-home" id="cinekit" aria-labelledby="cinekit-home-title">
+      <div class="cinekit-home-inner">
+        <div class="cinekit-home-heading">
+          <div>
+            <a class="cinekit-home-brand" href="{cinekit['website']}" target="_blank" rel="noopener noreferrer"><img {image_attributes('cinekit-logo', loading='lazy', sizes='44px')} alt="" />CineKit.AI <span aria-hidden="true">↗</span></a>
+            <p class="signal-eyebrow">Cinematic AI · Showcase 2026</p>
+            <h2 id="cinekit-home-title">From screenplay<br />to cinema.</h2>
+          </div>
+          <div class="cinekit-home-copy">
+            <p>Stories become films. Footage becomes a new world. CineKit brings cast, continuity, voices, and music into one creative workflow.</p>
+            <p class="cinekit-home-caption">Watch the showcase: films, mini series, and retakes made with CineKit.</p>
+            <div class="cinekit-home-actions"><a class="signal-button" href="{cinekit['website']}" target="_blank" rel="noopener noreferrer">Explore CineKit <span aria-hidden="true">↗</span></a><a class="signal-text-link" href="agentic-ai.html#cinekit-project">Inside the engine <span aria-hidden="true">→</span></a></div>
+          </div>
+        </div>
+        {generate_video_frame(cinekit['showcase_video'], cinekit['showcase_title'])}
+      </div>
+    </section>'''
+
+
 def generate_home_content():
-    return (generate_hero() + generate_proof() + generate_selected_work_grid()
+    return (generate_hero() + generate_cinekit_home_feature() + generate_proof() + generate_selected_work_grid()
             + generate_clineflow_section() + generate_home_research_callout() + generate_agentic_ai_callout()
             + generate_meme_arcade_callout() + generate_wwdc14_feature() + generate_ios_open_source_callout()
             + generate_books_media()
