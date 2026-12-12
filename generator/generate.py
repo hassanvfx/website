@@ -1298,7 +1298,7 @@ def generate_startup_case(project_id, index=0, kind="company"):
 def generate_project_case(project_id, index=0, include_related_publication=False, page=None):
     """Project-page case study using the Startup evidence format and technical lens."""
     case = PROJECT_CASES_BY_PAGE.get(page, {}).get(project_id, PROJECT_CASES[project_id])
-    icon_image = mobile_app_icon_asset(project_id) if page in {"mobile-apps", "agentic-ai"} else None
+    icon_image = case.get("icon_image") or (mobile_app_icon_asset(project_id) if page in {"mobile-apps", "agentic-ai"} else None)
     return generate_enriched_case(project_id, case, index, "project", "Technical contribution", include_project_action=True, include_related_publication=include_related_publication, icon_image=icon_image)
 
 

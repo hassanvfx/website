@@ -248,7 +248,7 @@ STARTUP_HERO_HIGHLIGHTS = (("spreeai", 0), ("community", 0), ("flyr", 0), ("vidd
 # for shared companies rather than repeating their facts in another page model.
 PROJECT_CASES = {
     "cinekit": {
-        "category": "Agentic filmmaking", "icon": "filmography", "accent": "cyan",
+        "category": "Agentic filmmaking", "icon": "filmography", "icon_image": "cinekit-logo", "accent": "cyan",
         "thesis": "A cinematic compiler: from story to film, and film back to an editable plan.",
         "contribution": "Built CineKit.AI around a shared Screenplay Spec that carries story, cast, continuity, shots, and sound through production. Code enforces fixed decisions while models handle creative choices. Review a complete preview with voices, music, and timing before generating video, or turn existing footage into an editable project for a new cast or world.",
         "contribution_source": "cinekit-paper", "additional_source": "cinekit-demo",
