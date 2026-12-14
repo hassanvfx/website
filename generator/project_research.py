@@ -152,8 +152,8 @@ RESEARCH_CASES = {
             ),
         },
         "flyr": {
-            "thesis": "A mobile rendering engine for fast, editable video stories.",
-            "contribution": "Co-founded FlyrTV and led its rendering and template architecture. The launch described a proprietary playback engine, editable stories, interactive links, and export for multiple social formats.",
+            "thesis": "Canva for video ads.",
+            "contribution": "Co-founded FlyrTV and led its rendering and template architecture, making professional video ads accessible through customizable templates. Creators could combine footage, text, and motion graphics, adapt stories for multiple social formats, and publish instantly through a proprietary playback engine. Interactive links and editing after publication kept campaigns flexible.",
             "contribution_source": "resume", "additional_source": "flyr-launch",
             "highlights": (
                 fact("10K+", "Customizable templates", "The April 2018 release reports a library produced with Renderfam Studios.", "Company-reported library", "flyr-templates"),

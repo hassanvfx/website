@@ -1248,7 +1248,7 @@ def generate_enriched_case(project_id, case, index=0, kind="company", narrative_
     entity = WAKEN_AI if project_id == "waken" else PROJECTS[project_id]
     name = case.get("name") or entity_name(entity)
     role = entity.get("role") or case.get("role") or "Independent project"
-    year = entity.get("year") or case.get("year") or "Current"
+    year = case.get("year") or entity.get("year") or "Current"
     source_links = generate_startup_source(case["contribution_source"])
     if case.get("additional_source"):
         source_links += generate_startup_source(case["additional_source"])

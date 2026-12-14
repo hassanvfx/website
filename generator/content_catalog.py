@@ -7,7 +7,7 @@ and under which editorial angle.
 
 from portfolio_data import (
     BOOKS, CLINEFLOW, CURRENT_PROJECTS, FEATURED_BOOKS, HISTORIC_COMPANIES,
-    MEME_ARCADE, PRESS, PROFESSIONAL_PROFILE, SWIFT_FOUNDATIONS, TWINCHAT_PAPER, WAKEN_AI,
+    INNOVATIONS, MEME_ARCADE, PRESS, PROFESSIONAL_PROFILE, SWIFT_FOUNDATIONS, TWINCHAT_PAPER, WAKEN_AI,
     WWDC14_FEATURE,
 )
 from technical_writing import TECHNICAL_WRITING
@@ -43,6 +43,7 @@ PROJECTS = {
     "twinchat-paper": TWINCHAT_PAPER,
     **{item["id"]: item for item in CURRENT_PROJECTS},
     **{item["id"]: item for item in HISTORIC_COMPANIES},
+    **{item["id"]: item for item in INNOVATIONS if item["id"] in {"onelapse", "cinekolor"}},
 }
 
 # The Mobile Apps introduction is a compact visual index of the mobile
@@ -84,7 +85,7 @@ PAGE_COMPOSITIONS = {
         "books": ("clineflow-book", "mac-silicon-book"),
     },
     "mobile-apps": {
-        "projects": ("meme-arcade", "spreeai", "btwinfriends", "twinchat", "community", "ultrakam", "flyr"),
+        "projects": ("meme-arcade", "spreeai", "btwinfriends", "twinchat", "community", "flyr", "ultrakam", "cinekolor", "onelapse", "viddy"),
         "open_source": ("swift-spm", "datastore", "webview-swiftui"),
         "articles": ("writing-wwdc14", "writing-demystify-swiftui", "writing-modular-swift", "writing-swiftspm", "writing-datastore", "writing-securevault", "writing-swiftwallet"),
         "books": ("meme-arcade-book",),
@@ -166,6 +167,12 @@ STARTUP_SOURCES = {
     "lyrics-refiner-repo": {"label": "Lyrics Refiner repository", "kind": "Open source", "url": "https://github.com/hassanvfx/lyrics-refiner"},
     "meme-arcade-book": {"label": "Meme Arcade engineering guide", "kind": "Technical book", "url": "https://hassanvfx.github.io/meme-arcade-book/"},
 }
+
+STARTUP_SOURCES.update({
+    "viddy-demo": {"label": "Viddy · product demo", "kind": "Product video", "url": "https://vimeo.com/1255031167"},
+    "onelapse-demo": {"label": "Onelapse · product demo", "kind": "Product video", "url": "https://vimeo.com/1255030265"},
+    "cinekolor-demo": {"label": "Cinekolor · product demo", "kind": "Product video", "url": "https://vimeo.com/1255029948"},
+})
 
 STARTUP_CASES = {
     "ultrakam": {
@@ -336,7 +343,39 @@ PROJECT_CASES = {
         ),
     },
 }
-PROJECT_CASES.update({project_id: STARTUP_CASES[project_id] for project_id in ("spreeai", "community", "ultrakam", "flyr")})
+PROJECT_CASES.update({
+    "onelapse": {
+        "category": "Motion photography", "icon": "filmography", "accent": "pink",
+        "thesis": "Live Photos before Apple.",
+        "contribution": PROJECTS["onelapse"]["description"],
+        "contribution_source": "onelapse-demo",
+        "highlights": tuple(
+            {"value": value, "label": label, "detail": detail, "scope": "Product capability", "source": "onelapse-demo"}
+            for value, label, detail in (
+                ("2013", "Motion meets photography", "An early approach to combining still photos and moving images."),
+                ("Live", "Photos with motion", "Preserve the movement around a photographic moment."),
+                ("Video", "High-resolution capture", "Use video capture as the foundation for a photographic experience."),
+                ("Stills", "Extract photo moments", "Select still-photo moments from captured video."),
+            )
+        ),
+    },
+    "cinekolor": {
+        "category": "Mobile color grading", "icon": "filmography", "accent": "cyan",
+        "thesis": "Film-grade color correction, in your pocket.",
+        "contribution": PROJECTS["cinekolor"]["description"],
+        "contribution_source": "cinekolor-demo",
+        "highlights": tuple(
+            {"value": value, "label": label, "detail": detail, "scope": "Product capability", "source": "cinekolor-demo"}
+            for value, label, detail in (
+                ("2013", "Professional mobile grading", "Bring film-production color workflows to a mobile device."),
+                ("3D LUTs", "Reusable color looks", "Support 3D lookup tables for consistent color treatments."),
+                ("Photoshop", "Connected creative workflow", "Integrate mobile color work with Photoshop."),
+                ("3 stages", "Fine color control", "Shape the image through a three-stage correction workflow."),
+            )
+        ),
+    },
+})
+PROJECT_CASES.update({project_id: STARTUP_CASES[project_id] for project_id in ("spreeai", "community", "ultrakam", "flyr", "viddy")})
 
 # A product can serve different readers without blurring its technical story.
 # These page-specific case records keep the shared product identity and cited
@@ -371,6 +410,21 @@ PROJECT_CASES_BY_PAGE = {
         },
     },
     "mobile-apps": {
+        "viddy": {
+            **PROJECT_CASES["viddy"], "year": "2012",
+            "thesis": "State-of-the-art live video filters before Instagram or Snapchat.",
+            "contribution": "Built the mobile VFX rendering architecture and video-creation pipeline for a social video platform that reached 45 million users. Real-time filters brought sophisticated visual effects to early smartphones.",
+            "highlights": (
+                {"value": "45M", "label": "Users", "detail": "Platform reach from my Viddy career account.", "scope": "Career account", "source": "resume"},
+                {"value": "Live", "label": "Real-time video filters", "detail": "Apply visual effects while creating mobile video.", "scope": "Product capability", "source": "viddy-demo"},
+                *PROJECT_CASES["viddy"]["highlights"][1:3],
+            ),
+        },
+        "ultrakam": {
+            **PROJECT_CASES["ultrakam"], "year": "2015",
+            "thesis": "2K film resolution on iPhone before Apple’s camera app.",
+        },
+        "flyr": {**PROJECT_CASES["flyr"], "year": "2018"},
         "btwinfriends": {
             "category": "Native companion app", "icon": "ios-open-source", "accent": "pink",
             "thesis": "A dependable native surface for returning to companion conversations.",

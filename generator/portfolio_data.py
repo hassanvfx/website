@@ -142,7 +142,7 @@ HISTORIC_COMPANIES = [
         "role": "iOS Architect",
         "highlight": "40M Users · $370M Peak Valuation",
         "description": "Built the mobile VFX rendering architecture and core video-creation pipeline across iOS and Android during the first wave of social video.",
-        "video": "https://www.youtube.com/embed/avccq32KfOE",
+        "video": "https://player.vimeo.com/video/1255031167",
         "stats": "$370M peak valuation",
         "press_quote": {
             "quote": "Viddy, the video-sharing app that has been called 'Instagram for video,' raised $30 million in funding at a valuation of $370 million.",
@@ -158,7 +158,7 @@ HISTORIC_COMPANIES = [
         "role": "Founder",
         "highlight": "2K Mobile Capture · WWDC14 Feature",
         "description": "Built a mobile filmmaking suite with 2K capture, time-lapse, slow motion, and a companion remote-control app for iPhone and iPad.",
-        "video": "https://www.youtube.com/embed/L8ljk21Oyx0",
+        "video": "https://player.vimeo.com/video/1255029947",
         "stats": "Featured by Apple at WWDC14",
         "press_quote": {
             "quote": "Tools for the next generation of content creators.",
@@ -179,7 +179,7 @@ HISTORIC_COMPANIES = [
         "role": "CTO & Co-founder",
         "highlight": "$6M+ Raised · Acquired by Pond5",
         "description": "Co-founded Flyr and led engineering from 0→1, building the product and technical organization behind a template-driven video platform with 10,000+ creative assets.",
-        "video": "https://www.youtube.com/embed/7GQm8h70PRg",
+        "video": "https://player.vimeo.com/video/1255029949",
         "stats": "$6M raised",
         "press_quote": {
             "quote": "Flyr was the first third-party company granted access to Snapchat's content API, a testament to their groundbreaking work in mobile video storytelling.",
@@ -533,17 +533,17 @@ INNOVATIONS = [
         "id": "onelapse",
         "name": "Onelapse",
         "year": "2013",
-        "tagline": "Photo and Video Capture · 2013",
-        "description": "Explored a media format blending high-resolution video with still photography, including extraction of photo moments from video.",
-        "video": "https://player.vimeo.com/video/66624830"
+        "tagline": "Live Photos Before Apple · 2013",
+        "description": "Created a Live Photos-style experience before Apple, blending high-resolution video with still photography and extracting photo moments from video.",
+        "video": "https://player.vimeo.com/video/1255030265"
     },
     {
         "id": "cinekolor",
         "name": "Cinekolor",
-        "year": "2014",
-        "tagline": "Professional Mobile Color Grading · 2014",
-        "description": "A mobile color-grading workflow with three-stage correction and 3D LUT export for film production. Featured by Apple.",
-        "video": "https://www.youtube.com/embed/g722kzRyzPo"
+        "year": "2013",
+        "tagline": "Film-Grade Mobile Color Correction · 2013",
+        "description": "Film-grade mobile color correction with 3D LUT support and Photoshop integration before Adobe brought comparable workflows to mobile.",
+        "video": "https://player.vimeo.com/video/1255029948"
     },
     {
         "id": "krommy",

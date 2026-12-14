@@ -117,7 +117,7 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn(generate.IMAGE_MANIFEST["meme-arcade-play"]["url"], re.search(r'<article class="startup-case .*?id="meme-arcade-project".*?</article>', mobile, re.S).group(0))
         self.assertIn("Ultrakam", mobile)
         self.assertLess(mobile.index('id="writing-wwdc14"'), mobile.index('id="writing-demystify-swiftui"'))
-        self.assertIn('https://www.youtube.com/embed/L8ljk21Oyx0', mobile)
+        self.assertIn('https://player.vimeo.com/video/1255029947', mobile)
         self.assertIn("KIE CLI &amp; MCP", agentic)
         self.assertLess(agentic.index('id="ai-copyright-weights-feature"'), agentic.index('id="articles"'))
         self.assertIn("Read the TwinChat paper", agentic)

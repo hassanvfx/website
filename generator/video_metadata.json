@@ -142,5 +142,35 @@
     "height": 113,
     "title": "cinekolor",
     "source": "https://www.youtube.com/oembed?format=json&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dg722kzRyzPo"
+  },
+  "https://player.vimeo.com/video/1255031167": {
+    "width": 240,
+    "height": 240,
+    "title": "Viddy",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1255031167"
+  },
+  "https://player.vimeo.com/video/1255030265": {
+    "width": 360,
+    "height": 240,
+    "title": "Onelapse",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1255030265"
+  },
+  "https://player.vimeo.com/video/1255029948": {
+    "width": 426,
+    "height": 240,
+    "title": "Cinekolor._The_Pocket_Color_Studio.",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1255029948"
+  },
+  "https://player.vimeo.com/video/1255029947": {
+    "width": 426,
+    "height": 240,
+    "title": "Ultrakam",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1255029947"
+  },
+  "https://player.vimeo.com/video/1255029949": {
+    "width": 426,
+    "height": 240,
+    "title": "FlyrTV",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1255029949"
   }
 }
