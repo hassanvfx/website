@@ -30,6 +30,14 @@ NAVIGATION = (
 )
 
 PROJECTS = {
+    "runway": {
+        "name": "Runway — Enterprise Inventory MCP", "role": "Creator", "year": "2026",
+        "video": "https://player.vimeo.com/video/1232111038",
+    },
+    "adgen": {
+        "name": "AdGen — MCP Ad Generation Engine", "role": "Creator", "year": "2026",
+        "video": "https://player.vimeo.com/video/1232076879",
+    },
     "cinekit": {
         "name": "CineKit.AI", "role": "Creator", "year": "2026 · Private beta",
         "website": "https://cinekit.ai/", "link_label": "Explore CineKit.AI",
@@ -79,7 +87,7 @@ PAGE_COMPOSITIONS = {
         "books": ("clineflow-book", "mac-silicon-book", "meme-arcade-book"),
     },
     "agentic-ai": {
-        "projects": ("cinekit", "clineflow", "btwinfriends", "twinchat", "newsmusic", "lyrics-refiner"),
+        "projects": ("cinekit", "clineflow", "runway", "adgen", "btwinfriends", "twinchat", "newsmusic", "lyrics-refiner"),
         "open_source": ("clineflow", "kie-api-python", "newsmusic", "lyrics-refiner"),
         "articles": ("ai-copyright-weights", "writing-agent-alignment"),
         "books": ("clineflow-book", "mac-silicon-book"),
@@ -145,6 +153,8 @@ GITHUB_FEATURED = ("clineflow", "kie-api-python", "ios-framework", "ios-storage"
 # Research checked 2026-09-07. Highlights distinguish personal contributions
 # from company-scale outcomes. A source link must support its whole highlight.
 STARTUP_SOURCES = {
+    "runway-demo": {"label": "Runway · workflow demo", "kind": "Product video", "url": "https://vimeo.com/1232111038"},
+    "adgen-demo": {"label": "AdGen · workflow demo", "kind": "Product video", "url": "https://vimeo.com/1232076879"},
     "cinekit-paper": {"label": "CineKit whitepaper · Dec 2026", "kind": "Author-reported architecture and results", "url": "https://cinekit.ai/paper/"},
     "cinekit-demo": {"label": "How CineKit works", "kind": "Product explainer", "url": "https://cinekit.ai/how-it-works"},
     "resume": {"label": "Résumé", "kind": "Career record", "url": PROFESSIONAL_PROFILE["pdf"]},
@@ -256,6 +266,30 @@ STARTUP_HERO_HIGHLIGHTS = (("spreeai", 0), ("community", 0), ("flyr", 0), ("vidd
 # lens on systems and technical choices. Existing startup cases stay canonical
 # for shared companies rather than repeating their facts in another page model.
 PROJECT_CASES = {
+    "runway": {
+        "category": "Enterprise inventory · MCP", "icon": "work", "accent": "cyan",
+        "thesis": "Inventory operations through conversation.",
+        "contribution": "Built an MCP-powered inventory system for YouChews that connects Claude to stock management, receiving, purchasing visibility, and lot traceability. Teams can record counts and deliveries in plain language, investigate shortages, and see how long supplies will last. The workflow resolves ambiguous requests, previews changes before confirmation, and supports reversing entire operations while preserving their history.",
+        "contribution_source": "runway-demo",
+        "highlights": (
+            {"value": "MCP", "label": "Conversational operations", "detail": "Turn everyday language into structured inventory counts and receiving records.", "scope": "Tool integration", "source": "runway-demo"},
+            {"value": "Runway", "label": "Stock and reorder visibility", "detail": "Surface days of supply, daily consumption, supplier lead times, and reorder recommendations.", "scope": "Inventory planning", "source": "runway-demo"},
+            {"value": "Confirm", "label": "Controlled changes", "detail": "Clarify ambiguous items, preview updates, and undo grouped operations while retaining their history.", "scope": "Human approval", "source": "runway-demo"},
+            {"value": "Lots", "label": "Traceability across operations", "detail": "Connect lot codes, expiration dates, open purchase orders, and recall investigations.", "scope": "Operational traceability", "source": "runway-demo"},
+        ),
+    },
+    "adgen": {
+        "category": "Creative workflow · MCP", "icon": "work", "accent": "pink",
+        "thesis": "From creative idea to measured campaign.",
+        "contribution": "Built a custom MCP workflow for YouChews that guides Claude through ad ideation, brief approval, creative composition, brand validation, and Meta campaign preparation. The system coordinates externally generated backgrounds with approved product assets, typography, and copy across three ad formats. It tracks each creative through explicit stages, keeps campaign activation under human control, and brings performance results back into the creative workflow.",
+        "contribution_source": "adgen-demo",
+        "highlights": (
+            {"value": "10 steps", "label": "Workflow orchestration", "detail": "Preserve progress from idea and approved brief through creative production, campaign preparation, and results review.", "scope": "Persistent workflow", "source": "adgen-demo"},
+            {"value": "3 formats", "label": "Brand-aware composition", "detail": "Combine supplied backgrounds with product imagery and text in square, portrait, and Stories formats.", "scope": "Creative production", "source": "adgen-demo"},
+            {"value": "Gates", "label": "Validation and correction", "detail": "Check copy, claims, dimensions, product imagery, and text placement; explain failures and guide corrections.", "scope": "Brand validation", "source": "adgen-demo"},
+            {"value": "Feedback", "label": "Human-controlled campaign loop", "detail": "Prepare campaigns in Meta paused, require human activation, and use reported results to qualify ads for video adaptation.", "scope": "Performance feedback", "source": "adgen-demo"},
+        ),
+    },
     "cinekit": {
         "category": "Agentic filmmaking", "icon": "filmography", "icon_image": "cinekit-logo", "accent": "cyan",
         "thesis": "A cinematic compiler: from story to film, and film back to an editable plan.",

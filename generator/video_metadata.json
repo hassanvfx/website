@@ -172,5 +172,17 @@
     "height": 240,
     "title": "FlyrTV",
     "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1255029949"
+  },
+  "https://player.vimeo.com/video/1232111038": {
+    "width": 426,
+    "height": 240,
+    "title": "YouChews Runway MCP",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1232111038"
+  },
+  "https://player.vimeo.com/video/1232076879": {
+    "width": 426,
+    "height": 240,
+    "title": "ADGEN MCP",
+    "source": "https://vimeo.com/api/oembed.json?url=https://vimeo.com/1232076879"
   }
 }
