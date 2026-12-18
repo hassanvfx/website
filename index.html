@@ -4514,9 +4514,7 @@ h1, h2, h3, h4, .identity-mark { font-family: var(--font-display) !important; }
   padding: clamp(48px, 5vw, 80px) var(--bridge-gutter);
   padding-right: calc(var(--bridge-gutter) + 280px);
 }
-.ai-sparks-callout-inner { --bridge-accent: #f5b7df; --bridge-light: #bb69bc; background: radial-gradient(ellipse at 100% 50%, #67336766, transparent 65%), linear-gradient(120deg, #271735, #191126); }
-.ios-sparks-callout-inner { --bridge-accent: #d0c2ff; --bridge-light: #8b7bed; background: radial-gradient(ellipse at 95% 30%, #6d5cdf55, transparent 60%), linear-gradient(120deg, #1c1b3c, #141429); }
-.writing-sparks-callout-inner { --bridge-accent: #d4f6ff; --bridge-light: #52d7f2; background: radial-gradient(ellipse at 94% 62%, rgba(137, 101, 238, .36), transparent 52%), linear-gradient(110deg, #0b6a88 0%, #275fa2 54%, #6a55c7 100%); }
+.ai-sparks-callout-inner, .ios-sparks-callout-inner, .writing-sparks-callout-inner { --bridge-accent: #d4f6ff; --bridge-light: #52d7f2; background: radial-gradient(ellipse at 94% 62%, rgba(137, 101, 238, .36), transparent 52%), linear-gradient(110deg, #0b6a88 0%, #275fa2 54%, #6a55c7 100%); }
 .sparks-bridge-kicker { display: block; color: var(--bridge-accent); font: 600 .68rem/1.5 var(--font-sans); letter-spacing: .16em; text-transform: uppercase; margin-bottom: 24px; }
 .ai-sparks-callout .sparks-callout-title, .ios-sparks-callout .sparks-callout-title, .writing-sparks-callout .sparks-callout-title { font-size: clamp(1.7rem, 2.8vw, 2.55rem); font-weight: 500; letter-spacing: -.035em; align-items: flex-start; }
 .ai-sparks-callout p, .ios-sparks-callout p, .writing-sparks-callout p { color: #d1c8d8; max-width: 58ch; }
@@ -4801,6 +4799,16 @@ main .startup-case[id] { scroll-margin-top: 72px; }
   .portfolio-row--book .home-tooling-visual { max-width: 100%; }
   .repository-card { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
+.wwdc14-feature.wwdc14-apps-showcase { display: flex; align-items: center; min-height: 900px; padding: clamp(100px, 10vw, 160px) 48px; background: radial-gradient(ellipse at 65% 45%, rgba(200, 167, 255, .10), transparent 62%), var(--ink); }
+.wwdc14-apps-showcase .wwdc14-inner { width: 100%; max-width: 1320px; gap: clamp(40px, 6vw, 96px); grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+.wwdc14-apps-showcase .wwdc14-copy h2 { margin: 28px 0; font-size: clamp(2.75rem, 5vw, 4.8rem); line-height: 1.08; letter-spacing: -.045em; }
+.wwdc14-apps-showcase .wwdc14-description { margin-top: 28px; font-size: 1.125rem; line-height: 1.8; }
+.wwdc14-apps-showcase .wwdc14-actions { margin-top: 36px; gap: 20px 28px; }
+@media (max-width: 800px) {
+  .wwdc14-feature.wwdc14-apps-showcase { min-height: 0; padding: 88px 24px 104px; }
+  .wwdc14-apps-showcase .wwdc14-inner { grid-template-columns: minmax(0, 1fr); gap: 56px; }
+  .wwdc14-apps-showcase .wwdc14-copy h2 { font-size: clamp(2.5rem, 9vw, 4rem); }
+}
 
 
   </style>
@@ -4982,58 +4990,15 @@ main .startup-case[id] { scroll-margin-top: 72px; }
     </div>
   </section>
 
-  <section class="meme-arcade-callout" id="memearcade" aria-labelledby="memearcade-chapter-title">
-    <header class="home-chapter-heading">
-      <div class="home-chapter-title">
-        <span class="home-chapter-icon"><svg class="sparks-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15.5 1h-8C6.12 1 5 2.12 5 3.5v17C5 21.88 6.12 23 7.5 23h8c1.38 0 2.5-1.12 2.5-2.5v-17C18 2.12 16.88 1 15.5 1m-4 21c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5m4.5-4H7V4h9z" /></svg></span>
-        <h2 id="memearcade-chapter-title">Mobile Apps</h2>
-      </div>
-      <p>Native experiences, playful products, and the engineering behind them.</p>
-      <div class="section-wayfinding"><a class="sparks-return" href="index.html#explore-work" aria-label="Back to the work overview"><span class="sparks-return-arrow" aria-hidden="true">←</span><span>Explore My Work</span></a></div>
-    </header>
-    <div class="meme-arcade-inner">
-      <div class="meme-arcade-copy">
-      <div class="meme-app-icon"><img src="assets/meme-arcade-icon.63064fd55bcd.webp" width="420" height="420" decoding="async" loading="lazy" alt="Neon purple Meme Arcade cabinet with pixel sunglasses and a heart speech bubble" class="meme-arcade-icon" /></div>
-      <span class="meme-arcade-badge">IPHONE GAME ARCADE</span>
-      <h3 id="memearcade-feature-title">Building a scroll-native arcade for iPhone.</h3>
-      <p class="meme-arcade-description">A hybrid SwiftUI gaming platform combining native discovery, instant web gameplay, community-created games, and reusable modular architecture.</p>
-      <p class="meme-arcade-technology">SwiftUI · Async/Await · Swift Package Manager · WKWebView · Hybrid Runtime</p>
-      <a href="https://hassanvfx.github.io/meme-arcade-book/" target="_blank" rel="noopener noreferrer" class="meme-arcade-cta">View project <span aria-hidden="true">→</span></a>
-      </div>
-      <div class="meme-carousel" role="region" aria-roledescription="carousel" aria-label="Meme Arcade app screens">
-        <div class="carousel-controls" hidden>
-          <button type="button" class="carousel-pause" aria-label="Pause slideshow">Pause</button>
-          <button type="button" class="carousel-prev" aria-label="Previous app screen">←</button>
-          <div class="carousel-dots"><button type="button" class="carousel-dot" aria-label="Show app screen 1: Play instantly" aria-current="true" data-slide="0"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" aria-label="Show app screen 2: Discover new favorites" aria-current="false" data-slide="1"><span aria-hidden="true"></span></button><button type="button" class="carousel-dot" aria-label="Show app screen 3: Track your hype" aria-current="false" data-slide="2"><span aria-hidden="true"></span></button></div>
-          <button type="button" class="carousel-next" aria-label="Next app screen">→</button>
-        </div>
-        <div class="meme-arcade-gallery" aria-live="off"><figure class="meme-arcade-screen-card" role="group" aria-roledescription="slide" aria-label="1 of 3">
-          <img src="assets/meme-arcade-play.c06251d39842.webp" width="416" height="900" decoding="async" loading="lazy" alt="Meme Arcade game screen showing a fast arcade driving game with brake and gas controls" />
-          <figcaption>Play instantly</figcaption>
-        </figure>
-        <figure class="meme-arcade-screen-card" role="group" aria-roledescription="slide" aria-label="2 of 3">
-          <img src="assets/meme-arcade-discover.d34d1c001b38.webp" width="416" height="900" decoding="async" loading="lazy" alt="Meme Arcade discovery screen with community-made games and categories" />
-          <figcaption>Discover new favorites</figcaption>
-        </figure>
-        <figure class="meme-arcade-screen-card" role="group" aria-roledescription="slide" aria-label="3 of 3">
-          <img src="assets/meme-arcade-profile.9b2ac94e9348.webp" width="414" height="900" decoding="async" loading="lazy" alt="Meme Arcade profile screen with play history, favorites, and game cards" />
-          <figcaption>Track your hype</figcaption>
-        </figure></div>
-        <span class="carousel-position">1 / 3</span>
-        <p class="carousel-status" role="status" aria-live="polite"></p>
-      </div>
-    </div>
-  </section>
-
-  <section class="wwdc14-feature" id="wwdc14">
+  <section class="wwdc14-feature wwdc14-apps-showcase" id="wwdc14">
     <div class="wwdc14-inner">
       <div class="wwdc14-copy">
         <div class="section-wayfinding"><span class="wwdc14-eyebrow">Apple WWDC14 Recognition</span><a class="sparks-return" href="index.html#explore-work" aria-label="Back to the work overview"><span class="sparks-return-arrow" aria-hidden="true">←</span><span>Explore My Work</span></a></div>
         <h2>Featured by Apple at WWDC14</h2>
         <p class="wwdc14-subtitle">Ultrakam Remote Control appeared in Apple’s WWDC14 Session 709</p>
-        <p class="wwdc14-description">Apple requested permission to include Ultrakam Remote Control assets in its presentation on cross-platform nearby networking. The app appeared in the official Session 709 deck.</p>
+        <p class="wwdc14-description">My work spans apps reaching millions of users, millions raised as a co-founder, and three startup exits—from early-stage products to enterprise platforms. Explore the apps and the engineering behind their impact.</p>
         <div class="wwdc14-actions">
-          <a href="assets/wwdc14-session-709-cross-platform-nearby-networking.pdf" target="_blank" rel="noopener noreferrer" class="wwdc14-btn wwdc14-btn-primary">View WWDC14 slide <span aria-hidden="true">↗</span></a>
+          <a href="mobile-apps.html#projects" class="wwdc14-btn wwdc14-btn-primary">View All Apps <span aria-hidden="true">→</span></a>
           <a href="https://uriostegui.medium.com/the-time-apple-featured-my-app-at-wwdc14-a42dc4cd19bb?postPublishedType=initial" target="_blank" rel="noopener noreferrer" class="wwdc14-text-link">Read the story <span aria-hidden="true">→</span></a>
         </div>
       </div>

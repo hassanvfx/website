@@ -546,15 +546,15 @@ def generate_impact_card(company):
 def generate_wwdc14_feature():
     """Generate the Apple WWDC14 Ultrakam recognition feature."""
     return f'''
-  <section class="wwdc14-feature" id="wwdc14">
+  <section class="wwdc14-feature wwdc14-apps-showcase" id="wwdc14">
     <div class="wwdc14-inner">
       <div class="wwdc14-copy">
         {generate_section_nav(WWDC14_FEATURE["eyebrow"], "wwdc14-eyebrow")}
         <h2>{WWDC14_FEATURE["title"]}</h2>
         <p class="wwdc14-subtitle">{WWDC14_FEATURE["subtitle"]}</p>
-        <p class="wwdc14-description">{WWDC14_FEATURE["description"]}</p>
+        <p class="wwdc14-description">{WWDC14_FEATURE["home_description"]}</p>
         <div class="wwdc14-actions">
-          <a href="{WWDC14_FEATURE["pdf_url"]}" target="_blank" rel="noopener noreferrer" class="wwdc14-btn wwdc14-btn-primary">View WWDC14 slide <span aria-hidden="true">↗</span></a>
+          <a href="{page_href('mobile-apps')}#projects" class="wwdc14-btn wwdc14-btn-primary">View All Apps <span aria-hidden="true">→</span></a>
           <a href="{WWDC14_FEATURE["medium_url"]}" target="_blank" rel="noopener noreferrer" class="wwdc14-text-link">Read the story <span aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -1440,7 +1440,7 @@ def generate_cinekit_home_feature():
 def generate_home_content():
     return (generate_hero() + generate_cinekit_home_feature() + generate_proof() + generate_selected_work_grid()
             + generate_clineflow_section() + generate_home_research_callout() + generate_agentic_ai_callout()
-            + generate_meme_arcade_callout() + generate_wwdc14_feature() + generate_ios_open_source_callout()
+            + generate_wwdc14_feature() + generate_ios_open_source_callout()
             + generate_books_media()
             + generate_about() + generate_quote())
 

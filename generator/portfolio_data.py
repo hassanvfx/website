@@ -206,6 +206,7 @@ HISTORIC_COMPANIES = [
 
 # APPLE WWDC14 - ULTRAKAM REMOTE CONTROL
 WWDC14_FEATURE = {
+    "home_description": "My work spans apps reaching millions of users, millions raised as a co-founder, and three startup exits—from early-stage products to enterprise platforms. Explore the apps and the engineering behind their impact.",
     "eyebrow": "Apple WWDC14 Recognition",
     "title": "Featured by Apple at WWDC14",
     "subtitle": "Ultrakam Remote Control appeared in Apple’s WWDC14 Session 709",

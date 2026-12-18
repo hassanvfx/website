@@ -73,12 +73,14 @@ class SiteTests(unittest.TestCase):
     def test_home_uses_the_requested_editorial_sequence(self):
         home = self.pages["index.html"]
         self.assertLess(home.index('id="clineflow"'), home.index('id="ai-copyright-weights"'))
-        self.assertLess(home.index('id="ai-copyright-weights"'), home.index('id="memearcade"'))
-        self.assertLess(home.index('id="memearcade"'), home.index('id="wwdc14"'))
+        self.assertLess(home.index('id="ai-copyright-weights"'), home.index('id="wwdc14"'))
+        self.assertNotIn('id="memearcade"', home)
         self.assertLess(home.index('id="wwdc14"'), home.index('id="books"'))
         self.assertNotIn('id="citations"', home)
         self.assertIn('>More Agentic AI<', home)
         self.assertIn('href="agentic-ai.html#projects">More Agentic AI', home)
+        self.assertIn('>View All Apps <span', home)
+        self.assertIn('href="mobile-apps.html#projects" class="wwdc14-btn wwdc14-btn-primary"', home)
         self.assertIn('>More Mobile Apps<', home)
         self.assertIn('href="mobile-apps.html#projects">More Mobile Apps', home)
 
