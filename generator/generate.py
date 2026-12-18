@@ -1429,7 +1429,7 @@ def generate_cinekit_home_feature():
           <div class="cinekit-home-copy">
             <p>Stories become films. Footage becomes a new world. CineKit brings cast, continuity, voices, and music into one creative workflow.</p>
             <p class="cinekit-home-caption">Watch the showcase: films, mini series, and retakes made with CineKit.</p>
-            <div class="cinekit-home-actions"><a class="signal-button" href="{cinekit['website']}" target="_blank" rel="noopener noreferrer">Explore CineKit <span aria-hidden="true">↗</span></a><a class="signal-text-link" href="agentic-ai.html#cinekit-project">Inside the engine <span aria-hidden="true">→</span></a></div>
+            <div class="cinekit-home-actions"><a class="signal-button" href="{cinekit['website']}" target="_blank" rel="noopener noreferrer">Explore CineKit <span aria-hidden="true">↗</span></a><a class="signal-text-link" href="http://cinekit.ai/contact#credits" target="_blank" rel="noopener noreferrer">Films &amp; Awards <span aria-hidden="true">↗</span></a></div>
           </div>
         </div>
         {generate_video_frame(cinekit['showcase_video'], cinekit['showcase_title'])}
