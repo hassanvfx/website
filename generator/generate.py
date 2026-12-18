@@ -438,7 +438,7 @@ def generate_clineflow_section(include_chapter=True):
     {generate_home_chapter_heading('clineflow') if include_chapter else ''}
     <div class="clineflow-installer-shell">
       <figure class="clineflow-hero clineflow-installer-hero">
-        <img {image_attributes("clineflow-hero", loading="lazy")} alt="Persistent Context, Open Knowledge — ClineFlow durable memory for agentic AI" />
+        {generate_video_frame(CLINEFLOW["hero_video"], "ClineFlow — Persistent Context, Open Knowledge")}
       </figure>
       <div class="clineflow-installer-inner">
         <a href="{CLINEFLOW["website"]}" target="_blank" rel="noopener noreferrer" class="clineflow-wordmark">Creator of {CLINEFLOW["name"]}</a>

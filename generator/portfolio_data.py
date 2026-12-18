@@ -499,6 +499,7 @@ CLINEFLOW = {
     "eyebrow": "Durable project memory",
     "description": "ClineFlow gives agentic AI systems durable project memory using open files instead of vendor-locked databases.",
     "website": "https://clineflow.com/",
+    "hero_video": "https://player.vimeo.com/video/1220645170",
     "installer_prompt": "Please install ClineFlow by following the instructions provided at https://github.com/hassanvfx/clineflow"
 }
 
