@@ -329,6 +329,17 @@
     "url": "assets/github-terminal-hero.3d9b11250544.webp",
     "width": 1200
   },
+  "google-icon": {
+    "fingerprint": "2dc43277163a",
+    "height": 64,
+    "max_width": 64,
+    "original_height": 128,
+    "original_width": 128,
+    "preset": "graphic",
+    "source": "https://www.gstatic.com/images/branding/googleg/2x/googleg_standard_color_64dp.png",
+    "url": "assets/google-icon.2dc43277163a.webp",
+    "width": 64
+  },
   "infinite-ai-context-cover": {
     "fingerprint": "f48f6bc7bb68",
     "height": 760,

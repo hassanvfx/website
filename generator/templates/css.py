@@ -3697,6 +3697,12 @@ img { max-width: 100%; }
 .signal-position span { color: var(--cyan); }
 .signal-summary { font-size: 1rem; color: #acbac6; line-height: 1.85; max-width: 480px; }
 .signal-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 20px 24px; margin-top: 30px; }
+.signal-actions.signal-ai-intro { flex-direction: column; align-items: flex-start; gap: 14px; }
+.signal-ai-intro p { margin: 0; color: var(--paper); font-size: 1.125rem; font-weight: 500; }
+.signal-ai-intro .innovation-badge { display: inline-flex; align-items: center; padding: 8px 14px; border: 1px solid rgba(200, 167, 255, .55); border-radius: 999px; font-size: .875rem; line-height: 1.4; color: var(--paper); }
+.signal-ai-intro .google-ai-button { gap: 12px; }
+.google-ai-button img { display: block; width: 20px; height: 20px; object-fit: contain; }
+.google-ai-button > span { margin-left: 8px; }
 .signal-button { display: inline-flex; align-items: center; justify-content: center; gap: 24px; min-height: 50px; padding: 14px 22px; background: var(--cyan);  border-radius: 4px; color: #071015; font-size: .875rem; line-height: 1.45; font-weight: 600; transition: background 180ms var(--ease), box-shadow 180ms var(--ease); }
 .signal-button:hover { background: #b1f2fc; color: #071015; box-shadow: 0 0 26px #75e1f425; }
 .signal-text-link { font-size: .875rem; color: var(--paper); padding: 12px 0; min-height: 44px; }

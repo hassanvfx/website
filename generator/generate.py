@@ -1710,9 +1710,9 @@ def generate_hero():
           <h1 id="hero-title">Hassan<br /><em>Uriostegui.</em></h1>
           <p class="signal-position">Principal Engineer.<br />Founder. <span>AI-Native.</span></p>
           <p class="signal-summary">I build AI-native products from prototype to production—agentic systems, consumer platforms, and high-performance mobile applications.</p>
-          <div class="signal-actions">
-            <a class="signal-button" href="https://intro.co/hassanuriostegui" target="_blank" rel="noopener noreferrer">Book a consultation <span aria-hidden="true">↗</span></a>
-            <a class="signal-text-link" href="#explore-work">Explore my work <span aria-hidden="true">→</span></a>
+          <div class="signal-actions signal-ai-intro">
+            <p class="innovation-badge">15+ years of innovation</p>
+            <a class="signal-button google-ai-button" href="https://www.google.com/search?udm=50&amp;q=Who+is+Hassan+Uriostegui" target="_blank" rel="noopener noreferrer"><img {image_attributes('google-icon', sizes='20px')} alt="" />Ask Google AI <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <figure class="portrait-stage">
